@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Telco Observatory</title>
+<meta name="description" content="Weekly metrics of the open-source software used to build mobile networks: activity, survival and AI attribution of RAN, core, orchestration and platform projects since 2001.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <h1>Open Telco Observatory</h1>
+  <p class="lede">Can we build a mobile network with open components? We track the open-source projects that make it possible, and update their activity, survival and AI attribution every week.</p>
+  <p class="meta" id="meta">Loading…</p>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<main class="wrap">
+  <section id="map-section">
+    <h2>The ecosystem today</h2>
+    <p class="note">Open-source projects to build a mobile network, by network segment and layer. A project is <em>abandoned</em> after 12 months without commits. Hover over a project for details; click it to find it in the table.</p>
+    <div class="legend" id="map-legend"></div>
+    <div id="map"></div>
+  </section>
+
+  <section>
+    <h2>Activity since <span id="first-year">2001</span></h2>
+    <p class="note">Commits per year, by layer (top), and per project (bottom: one row per project, grouped by layer and sorted by first commit). The current year is partial.</p>
+    <div class="legend" id="layer-legend"></div>
+    <div id="stack" class="chart"></div>
+    <div id="heat" class="chart"></div>
+    <div class="legend" id="heat-legend"></div>
+  </section>
+
+  <section>
+    <h2>Who signs the commits</h2>
+    <p class="note">Share of commits made by automation bots (dependency updates, CI, translations) and explicitly credited to AI tools (co-authorship trailers, “generated with” banners, AI-agent authors), per quarter. AI attribution is a lower bound: only declared use is visible.</p>
+    <div class="legend" id="machine-legend"></div>
+    <div class="two">
+      <div><h3>Telco-specific projects</h3><div id="m-telco" class="chart"></div></div>
+      <div><h3>General-purpose projects</h3><div id="m-general" class="chart"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What changed this week</h2>
+    <div id="changes"></div>
+  </section>
+
+  <section id="table-section">
+    <h2>All projects</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search projects…" aria-label="Search projects">
+      <select id="f-layer" aria-label="Layer"><option value="">All layers</option></select>
+      <select id="f-status" aria-label="Status"><option value="">Any status</option><option value="active">Active</option><option value="abandoned">Abandoned</option><option value="continued">Continued by a successor</option></select>
+      <label><input id="f-telco" type="checkbox"> Telco-specific only</label>
+      <span class="count" id="count"></span>
+      <a class="dl" href="data/projects.json" download>Download JSON</a>
+    </div>
+    <div class="tablewrap"><table id="table"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p><strong>Method.</strong> For each project we retrieve the commit history of its repositories (without file contents), and count non-merge commits on all branches, dated by committer date and de-duplicated by hash. A project is abandoned if it has had no commits in the last 12 months, and <em>continued</em> if its successor is active. Authors are counted by e-mail address in memory only: no e-mail, name or hash is published. The patterns used to detect bots and AI attribution are in <a href="https://github.com/pbluc3m/opentelco/blob/main/config/signals.yaml">config/signals.yaml</a>. Commits are a proxy of development effort, not of quality or adoption.</p>
+    <p><strong>Origin.</strong> The observatory extends a ten-year retrospective of the projects we reviewed in 2016 (marked in dark blue in the map). The selection rule for new projects is: open source, with a public history, and relevant to build or test a mobile network.</p>
+    <p><strong>Add a project.</strong> Edit <a href="https://github.com/pbluc3m/opentelco/blob/main/projects.yaml">projects.yaml</a> and open a pull request (see <a href="https://github.com/pbluc3m/opentelco/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>).</p>
+    <p><strong>Cite.</strong> P. Serrano, A. Garcia-Saavedra, Y. Grunenberger, “Can We Build a Mobile Network with Open Components? A Ten-Year Retrospective” (in preparation). Data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; code: MIT. Source: <a href="https://github.com/pbluc3m/opentelco">github.com/pbluc3m/opentelco</a>.</p>
+  </section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<div id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>

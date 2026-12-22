@@ -1,0 +1,811 @@
+# Open Telco Observatory: tracked projects.
+# One entry per project. A project may span several repositories (commits are de-duplicated by hash).
+# Fields: id (unique, kebab-case, prefix = area), name, layer, segment (network functions and testing only),
+#   telco_specific, in_2016_review (part of the 2016 snapshot; do not set for new projects), foundation (optional),
+#   lineage (optional, groups projects that continue each other), successor (optional, id of the project that continues it),
+#   repos (git URLs; any public git host).
+# Layers: Network functions | Testing, emulation & labs | Orchestration & automation | Cloud platform & SDN | Packet processing | Radio hardware & SDR
+# Segments: Devices & SIM | RAN | RAN control | Core network | Voice (IMS) | Exposure
+- id: c16-ceph
+  name: Ceph
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  foundation: Linux Foundation (Ceph)
+  repos:
+  - https://github.com/ceph/ceph.git
+- id: c16-cgmanager
+  name: CGManager
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/lxc/cgmanager.git
+- id: c16-cloudstack
+  name: CloudStack
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  foundation: Apache Software Foundation
+  repos:
+  - https://github.com/apache/cloudstack.git
+- id: c16-docker
+  name: Docker (Moby)
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/moby/moby.git
+- id: c16-eucalyptus
+  name: Eucalyptus
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/eucalyptus/eucalyptus.git
+- id: c16-fboss
+  name: FBOSS
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/facebook/fboss.git
+- id: vim-k8s
+  name: Kubernetes
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: false
+  foundation: CNCF
+  repos:
+  - https://github.com/kubernetes/kubernetes.git
+- id: virt-kubevirt
+  name: KubeVirt
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: false
+  foundation: CNCF
+  repos:
+  - https://github.com/kubevirt/kubevirt.git
+- id: virt-lxc
+  name: LXC
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/lxc/lxc.git
+- id: c16-lxd
+  name: LXD
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/canonical/lxd.git
+- id: vim-multus
+  name: Multus
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: false
+  foundation: Kubernetes Network Plumbing WG
+  repos:
+  - https://github.com/k8snetworkplumbingwg/multus-cni.git
+- id: sdn-onos
+  name: ONOS
+  layer: Cloud platform & SDN
+  telco_specific: true
+  in_2016_review: true
+  foundation: ex-ONF
+  repos:
+  - https://github.com/opennetworkinglab/onos.git
+- id: virt-tungsten
+  name: OpenContrail / Tungsten Fabric
+  layer: Cloud platform & SDN
+  telco_specific: true
+  in_2016_review: true
+  foundation: LF Networking (archived)
+  repos:
+  - https://github.com/Juniper/contrail-controller.git
+  - https://github.com/tungstenfabric/tf-controller.git
+- id: sdn-odl
+  name: OpenDaylight
+  layer: Cloud platform & SDN
+  telco_specific: true
+  in_2016_review: true
+  foundation: LF Networking
+  repos:
+  - https://github.com/opendaylight/controller.git
+  - https://github.com/opendaylight/netconf.git
+- id: c16-opennebula
+  name: OpenNebula
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/OpenNebula/one.git
+- id: vim-openstack
+  name: OpenStack
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  foundation: OpenInfra Foundation
+  repos:
+  - https://github.com/openstack/neutron.git
+  - https://github.com/openstack/nova.git
+- id: c16-openvim
+  name: OpenVIM
+  layer: Cloud platform & SDN
+  telco_specific: true
+  in_2016_review: true
+  successor: orch-osm
+  repos:
+  - https://github.com/nfvlabs/openvim.git
+- id: sdn-ryu
+  name: Ryu
+  layer: Cloud platform & SDN
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/faucetsdn/ryu.git
+- id: virt-xen
+  name: Xen
+  layer: Cloud platform & SDN
+  telco_specific: false
+  in_2016_review: true
+  foundation: Linux Foundation (Xen Project)
+  repos:
+  - https://github.com/xen-project/xen.git
+- id: exp-camara
+  name: CAMARA
+  layer: Network functions
+  segment: Exposure
+  telco_specific: true
+  in_2016_review: false
+  foundation: Linux Foundation (CAMARA)
+  repos:
+  - https://github.com/camaraproject/DeviceLocation.git
+  - https://github.com/camaraproject/NumberVerification.git
+  - https://github.com/camaraproject/QualityOnDemand.git
+  - https://github.com/camaraproject/SimSwap.git
+- id: core-ella
+  name: Ella Core
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/ellanetworks/core.git
+- id: core-eupf
+  name: eUPF
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/edgecomllc/eupf.git
+- id: ric-flexric
+  name: FlexRIC
+  layer: Network functions
+  segment: RAN control
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://gitlab.eurecom.fr/mosaic5g/flexric.git
+- id: core-free5gc
+  name: free5GC
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/free5gc/amf.git
+  - https://github.com/free5gc/free5gc.git
+  - https://github.com/free5gc/go-upf.git
+  - https://github.com/free5gc/nrf.git
+  - https://github.com/free5gc/smf.git
+- id: proto-freediameter
+  name: freeDiameter
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/freeDiameter/freeDiameter.git
+- id: ims-kamailio
+  name: Kamailio
+  layer: Network functions
+  segment: Voice (IMS)
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/kamailio/kamailio.git
+- id: sim-lpac
+  name: lpac (eSIM)
+  layer: Network functions
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/estkme-group/lpac.git
+- id: core-magma
+  name: Magma
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  foundation: Linux Foundation (LF Connectivity)
+  repos:
+  - https://github.com/magma/magma.git
+- id: ran-aerial
+  name: NVIDIA Aerial
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/NVIDIA/aerial-cuda-accelerated-ran.git
+- id: ran-oransc-du
+  name: O-RAN SC DU
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking (O-RAN SC)
+  repos:
+  - https://github.com/o-ran-sc/o-du-l2.git
+  - https://github.com/o-ran-sc/o-du-phy.git
+- id: ric-oransc
+  name: O-RAN SC RIC
+  layer: Network functions
+  segment: RAN control
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking (O-RAN SC)
+  repos:
+  - https://github.com/o-ran-sc/nonrtric.git
+  - https://github.com/o-ran-sc/ric-plt-e2.git
+  - https://github.com/o-ran-sc/ric-plt-e2mgr.git
+  - https://github.com/o-ran-sc/ric-plt-rtmgr.git
+  - https://github.com/o-ran-sc/ric-plt-submgr.git
+- id: core-oaicn
+  name: OAI CN
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/OPENAIRINTERFACE/openair-epc-fed.git
+  - https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-amf.git
+  - https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-smf.git
+  - https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-upf.git
+- id: ran-ocudu
+  name: OCUDU
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  foundation: Linux Foundation (OCUDU)
+  lineage: srsran-project
+  repos:
+  - https://gitlab.com/ocudu/ocudu.git
+- id: core-open5gs
+  name: Open5GS (ex-NextEPC)
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/open5gs/open5gs.git
+- id: ran-oai
+  name: OpenAirInterface RAN
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  foundation: LF Networking (Duranta)
+  repos:
+  - https://gitlab.eurecom.fr/oai/openairinterface5g.git
+- id: c16-openbsc
+  name: OpenBSC
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  successor: core-osmo
+  repos:
+  - https://github.com/osmocom/openbsc.git
+- id: ran-openbts
+  name: OpenBTS
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/RangeNetworks/openbts.git
+- id: ran-openbts-umts
+  name: OpenBTS-UMTS
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/RangeNetworks/OpenBTS-UMTS.git
+- id: exp-capif
+  name: OpenCAPIF
+  layer: Network functions
+  segment: Exposure
+  telco_specific: true
+  in_2016_review: false
+  foundation: ETSI
+  repos:
+  - https://labs.etsi.org/rep/ocf/capif.git
+- id: ran-openlte
+  name: openLTE
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://git.code.sf.net/p/openlte/code
+- id: ric-openrangym
+  name: OpenRAN Gym
+  layer: Network functions
+  segment: RAN control
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/wineslab/colosseum-near-rt-ric.git
+  - https://github.com/wineslab/colosseum-scope.git
+- id: ims-opensips
+  name: OpenSIPS
+  layer: Network functions
+  segment: Voice (IMS)
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/OpenSIPS/opensips.git
+- id: ims-osmoepdg
+  name: osmo-epdg
+  layer: Network functions
+  segment: Voice (IMS)
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://gitea.osmocom.org/erlang/osmo-epdg.git
+- id: core-osmo
+  name: Osmocom core
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/osmocom/libosmo-sigtran.git
+  - https://github.com/osmocom/osmo-ggsn.git
+  - https://github.com/osmocom/osmo-hlr.git
+  - https://github.com/osmocom/osmo-msc.git
+  - https://github.com/osmocom/osmo-sgsn.git
+- id: ran-osmo
+  name: Osmocom RAN (2G/3G)
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/osmocom/osmo-bsc.git
+  - https://github.com/osmocom/osmo-bts.git
+  - https://github.com/osmocom/osmo-hnbgw.git
+  - https://github.com/osmocom/osmo-pcu.git
+  - https://github.com/osmocom/osmo-trx.git
+- id: c16-osmocombb
+  name: OsmocomBB
+  layer: Network functions
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/osmocom/osmocom-bb.git
+- id: proto-pycrate
+  name: pycrate
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/P1sec/pycrate.git
+- id: core-pyhss
+  name: PyHSS
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/pyhss/pyhss.git
+- id: sim-pysim
+  name: pySim
+  layer: Network functions
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/osmocom/pysim.git
+  - https://github.com/osmocom/simtrace2.git
+- id: ims-restcomm
+  name: Restcomm jSS7/jDiameter
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/RestComm/jdiameter.git
+  - https://github.com/RestComm/jss7.git
+- id: ims-rtpengine
+  name: rtpengine
+  layer: Network functions
+  segment: Voice (IMS)
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/sipwise/rtpengine.git
+- id: core-sdcore
+  name: SD-Core (ex-OMEC)
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  foundation: Aether Directed Fund (LF)
+  repos:
+  - https://github.com/omec-project/amf.git
+  - https://github.com/omec-project/nrf.git
+  - https://github.com/omec-project/smf.git
+  - https://github.com/omec-project/upf.git
+- id: ric-sdran
+  name: SD-RAN
+  layer: Network functions
+  segment: RAN control
+  telco_specific: true
+  in_2016_review: false
+  foundation: Aether Directed Fund (LF)
+  repos:
+  - https://github.com/onosproject/onos-e2t.git
+  - https://github.com/onosproject/sdran-in-a-box.git
+- id: ran-srs4g
+  name: srsRAN 4G (ex-srsLTE)
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/srsran/srsRAN_4G.git
+- id: ran-srs5g
+  name: srsRAN Project
+  layer: Network functions
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  lineage: srsran-project
+  successor: ran-ocudu
+  repos:
+  - https://github.com/srsran/srsRAN_Project.git
+- id: core-travelping
+  name: Travelping UPG-VPP
+  layer: Network functions
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/travelping/ergw.git
+  - https://github.com/travelping/upg-vpp.git
+- id: orch-5gtango
+  name: 5GTANGO
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/sonata-nfv/son-sp-infrabstract.git
+- id: orch-cloudify
+  name: Cloudify
+  layer: Orchestration & automation
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/cloudify-cosmo/cloudify-manager.git
+- id: orch-cord
+  name: CORD
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: true
+  foundation: ex-ONF
+  repos:
+  - https://github.com/opencord/xos.git
+- id: orch-emco
+  name: EMCO
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking
+  repos:
+  - https://github.com/project-emco/emco-base.git
+- id: orch-juju
+  name: Juju
+  layer: Orchestration & automation
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/juju/juju.git
+- id: orch-katana
+  name: Katana
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/core-ncsrd/katana.git
+- id: orch-nephio
+  name: Nephio
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking
+  repos:
+  - https://github.com/nephio-project/api.git
+  - https://github.com/nephio-project/nephio.git
+- id: orch-onap
+  name: ONAP
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking
+  repos:
+  - https://github.com/onap/cps.git
+  - https://github.com/onap/sdc.git
+  - https://github.com/onap/so.git
+- id: orch-openbaton
+  name: Open Baton
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/openbaton/NFVO.git
+- id: orch-openslice
+  name: OpenSlice
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://labs.etsi.org/rep/osl/code/org.etsi.osl.main.git
+- id: orch-opnfv
+  name: OPNFV / Anuket
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: true
+  foundation: LF Networking (Anuket)
+  repos:
+  - https://github.com/anuket-project/anuket-specifications.git
+  - https://github.com/opnfv/functest.git
+- id: orch-osm
+  name: OSM (ex-OpenMANO)
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: true
+  foundation: ETSI
+  repos:
+  - https://github.com/nfvlabs/openmano.git
+  - https://osm.etsi.org/gitlab/osm/LCM.git
+  - https://osm.etsi.org/gitlab/osm/NBI.git
+  - https://osm.etsi.org/gitlab/osm/RO.git
+- id: orch-sylva
+  name: Sylva
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: Linux Foundation Europe
+  repos:
+  - https://gitlab.com/sylva-projects/sylva-core.git
+- id: orch-tacker
+  name: Tacker
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: true
+  foundation: OpenInfra Foundation
+  repos:
+  - https://github.com/openstack/tacker.git
+- id: orch-tfs
+  name: TeraFlowSDN
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: ETSI
+  repos:
+  - https://labs.etsi.org/rep/tfs/controller.git
+- id: orch-xgvela
+  name: XGVela
+  layer: Orchestration & automation
+  telco_specific: true
+  in_2016_review: false
+  foundation: LF Networking
+  repos:
+  - https://github.com/XGVela/XGVela.git
+- id: dp-dpdk
+  name: DPDK
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  foundation: Linux Foundation
+  repos:
+  - https://github.com/DPDK/dpdk.git
+- id: dp-vpp
+  name: FD.io VPP
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  foundation: LF Networking (FD.io)
+  repos:
+  - https://github.com/FDio/vpp.git
+- id: c16-netmap
+  name: netmap
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/luigirizzo/netmap.git
+- id: dp-ovs
+  name: Open vSwitch
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  foundation: Linux Foundation
+  repos:
+  - https://github.com/openvswitch/ovs.git
+- id: c16-odp
+  name: OpenDataPlane
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  foundation: Linaro
+  repos:
+  - https://github.com/OpenDataPlane/odp.git
+- id: c16-pfring
+  name: PF_RING
+  layer: Packet processing
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/ntop/PF_RING.git
+- id: hw-bladerf
+  name: bladeRF
+  layer: Radio hardware & SDR
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/Nuand/bladeRF.git
+- id: hw-gnuradio
+  name: GNU Radio
+  layer: Radio hardware & SDR
+  telco_specific: false
+  in_2016_review: false
+  repos:
+  - https://github.com/gnuradio/gnuradio.git
+- id: c16-hackrf
+  name: HackRF
+  layer: Radio hardware & SDR
+  telco_specific: false
+  in_2016_review: true
+  repos:
+  - https://github.com/greatscottgadgets/hackrf.git
+- id: hw-lime
+  name: LimeSuite
+  layer: Radio hardware & SDR
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/myriadrf/LimeSuite.git
+- id: hw-opencellular
+  name: OpenCellular
+  layer: Radio hardware & SDR
+  telco_specific: true
+  in_2016_review: true
+  foundation: Telecom Infra Project
+  repos:
+  - https://github.com/Telecominfraproject/OpenCellular.git
+- id: c16-rtlsdr
+  name: rtl-sdr
+  layer: Radio hardware & SDR
+  telco_specific: false
+  in_2016_review: false
+  repos:
+  - https://github.com/osmocom/rtl-sdr.git
+- id: c16-terragraph
+  name: Terragraph
+  layer: Radio hardware & SDR
+  telco_specific: false
+  in_2016_review: false
+  foundation: Telecom Infra Project
+  repos:
+  - https://github.com/terragraph/meta-terragraph.git
+- id: hw-uhd
+  name: UHD (USRP)
+  layer: Radio hardware & SDR
+  telco_specific: true
+  in_2016_review: true
+  repos:
+  - https://github.com/EttusResearch/uhd.git
+- id: sim-lena
+  name: 5G-LENA
+  layer: Testing, emulation & labs
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://gitlab.com/cttc-lena/nr.git
+- id: lab-aether
+  name: Aether OnRamp
+  layer: Testing, emulation & labs
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  foundation: Aether Directed Fund (LF)
+  repos:
+  - https://github.com/opennetworkinglab/aether-onramp.git
+- id: lab-dockeropen5gs
+  name: docker_open5gs
+  layer: Testing, emulation & labs
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/herlesupreeth/docker_open5gs.git
+- id: test-titan
+  name: Eclipse Titan
+  layer: Testing, emulation & labs
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  foundation: Eclipse Foundation
+  repos:
+  - https://gitlab.eclipse.org/eclipse/titan/titan.core.git
+- id: test-gnbsim
+  name: gnbsim
+  layer: Testing, emulation & labs
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: false
+  foundation: Aether Directed Fund (LF)
+  repos:
+  - https://github.com/omec-project/gnbsim.git
+- id: lab-openverso
+  name: OpenVerso 5g-charts
+  layer: Testing, emulation & labs
+  segment: Core network
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/Gradiant/5g-charts.git
+- id: test-packetrusher
+  name: PacketRusher
+  layer: Testing, emulation & labs
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/HewlettPackard/PacketRusher.git
+- id: sim-simu5g
+  name: Simu5G
+  layer: Testing, emulation & labs
+  segment: RAN
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/Unipisa/Simu5G.git
+- id: test-sipp
+  name: SIPp
+  layer: Testing, emulation & labs
+  segment: Voice (IMS)
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/SIPp/sipp.git
+- id: test-ueransim
+  name: UERANSIM
+  layer: Testing, emulation & labs
+  segment: Devices & SIM
+  telco_specific: true
+  in_2016_review: false
+  repos:
+  - https://github.com/aligungr/UERANSIM.git

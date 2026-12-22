@@ -1,0 +1,9 @@
+# Patterns used to classify commits (case-insensitive Python regular expressions).
+# A commit is 'ai' if its message has an AI trailer or banner, or its author/committer is an AI agent;
+# otherwise 'bot' if its author is an automation bot; otherwise 'human'.
+# AI attribution is a LOWER BOUND: only declared use is visible.
+ai_tools: '(claude|anthropic|copilot|cursor|aider|devin|codex|openai(?!r)|chatgpt|gpt-?[0-9]|gemini|windsurf|codeium|amazon q|jules|junie|cline|qwen|deepseek|kiro|opencode)'
+ai_trailer_keys: '(co-authored-by|assisted-by|generated-by|ai-assisted-by|coauthored-by)'
+ai_banner: 'generated (with|by) \[?(claude code|cursor|aider|codex|copilot|gemini)'
+ai_agent: '(copilot@users\.noreply|\bcopilot\b|claude\[bot\]|claude@|devin-ai|cursoragent|cursor agent|codex|openai(?!r)|google-labs-jules|gemini-code-assist|amazon-q)'
+bot: '(\[bot\]|dependabot|renovate|greenkeeper|snyk-bot|pyup-bot|jenkins|zuul|gerrit@|github-actions|weblate|transifex|openstack-infra|noreply@openstack|proposal bot|pre-commit-ci|mergify|k8s-ci-robot|-bot@|\bbot@|ci-bot|buildbot|travis-ci|travis@|azure-pipelines|translation)'
