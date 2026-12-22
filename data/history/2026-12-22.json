@@ -1,0 +1,674 @@
+{
+ "c16-ceph": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 12629,
+  "authors_12m": 369,
+  "ai_12m": 1833
+ },
+ "c16-cgmanager": {
+  "status": "abandoned",
+  "last_commit": "2019-03-12",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "c16-cloudstack": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 1626,
+  "authors_12m": 122,
+  "ai_12m": 105
+ },
+ "c16-docker": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 2507,
+  "authors_12m": 144,
+  "ai_12m": 118
+ },
+ "c16-eucalyptus": {
+  "status": "abandoned",
+  "last_commit": "2017-11-08",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "c16-fboss": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 10087,
+  "authors_12m": 356,
+  "ai_12m": 13
+ },
+ "vim-k8s": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 6879,
+  "authors_12m": 709,
+  "ai_12m": 15
+ },
+ "virt-kubevirt": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 4320,
+  "authors_12m": 164,
+  "ai_12m": 2058
+ },
+ "virt-lxc": {
+  "status": "active",
+  "last_commit": "2026-11-29",
+  "commits_12m": 132,
+  "authors_12m": 33,
+  "ai_12m": 0
+ },
+ "c16-lxd": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 12559,
+  "authors_12m": 79,
+  "ai_12m": 97
+ },
+ "vim-multus": {
+  "status": "active",
+  "last_commit": "2026-12-14",
+  "commits_12m": 85,
+  "authors_12m": 26,
+  "ai_12m": 10
+ },
+ "sdn-onos": {
+  "status": "abandoned",
+  "last_commit": "2023-03-03",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "virt-tungsten": {
+  "status": "abandoned",
+  "last_commit": "2024-04-18",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "sdn-odl": {
+  "status": "active",
+  "last_commit": "2026-12-20",
+  "commits_12m": 1328,
+  "authors_12m": 17,
+  "ai_12m": 212
+ },
+ "c16-opennebula": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 1051,
+  "authors_12m": 39,
+  "ai_12m": 0
+ },
+ "vim-openstack": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 1873,
+  "authors_12m": 104,
+  "ai_12m": 684
+ },
+ "c16-openvim": {
+  "status": "continued",
+  "last_commit": "2016-12-20",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "sdn-ryu": {
+  "status": "abandoned",
+  "last_commit": "2023-11-02",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "virt-xen": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 2751,
+  "authors_12m": 97,
+  "ai_12m": 118
+ },
+ "exp-camara": {
+  "status": "active",
+  "last_commit": "2026-12-19",
+  "commits_12m": 541,
+  "authors_12m": 23,
+  "ai_12m": 0
+ },
+ "core-ella": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 1199,
+  "authors_12m": 8,
+  "ai_12m": 3
+ },
+ "core-eupf": {
+  "status": "active",
+  "last_commit": "2026-11-03",
+  "commits_12m": 175,
+  "authors_12m": 9,
+  "ai_12m": 9
+ },
+ "ric-flexric": {
+  "status": "active",
+  "last_commit": "2026-11-17",
+  "commits_12m": 253,
+  "authors_12m": 16,
+  "ai_12m": 33
+ },
+ "core-free5gc": {
+  "status": "active",
+  "last_commit": "2026-12-13",
+  "commits_12m": 882,
+  "authors_12m": 45,
+  "ai_12m": 27
+ },
+ "proto-freediameter": {
+  "status": "active",
+  "last_commit": "2026-12-16",
+  "commits_12m": 102,
+  "authors_12m": 7,
+  "ai_12m": 86
+ },
+ "ims-kamailio": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 3977,
+  "authors_12m": 155,
+  "ai_12m": 26
+ },
+ "sim-lpac": {
+  "status": "active",
+  "last_commit": "2026-12-16",
+  "commits_12m": 29,
+  "authors_12m": 16,
+  "ai_12m": 1
+ },
+ "core-magma": {
+  "status": "active",
+  "last_commit": "2026-07-11",
+  "commits_12m": 107,
+  "authors_12m": 13,
+  "ai_12m": 0
+ },
+ "ran-aerial": {
+  "status": "active",
+  "last_commit": "2026-12-19",
+  "commits_12m": 7,
+  "authors_12m": 1,
+  "ai_12m": 0
+ },
+ "ran-oransc-du": {
+  "status": "active",
+  "last_commit": "2026-10-21",
+  "commits_12m": 4,
+  "authors_12m": 0,
+  "ai_12m": 4
+ },
+ "ric-oransc": {
+  "status": "active",
+  "last_commit": "2026-10-21",
+  "commits_12m": 37,
+  "authors_12m": 4,
+  "ai_12m": 10
+ },
+ "core-oaicn": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 553,
+  "authors_12m": 13,
+  "ai_12m": 115
+ },
+ "ran-ocudu": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 6278,
+  "authors_12m": 68,
+  "ai_12m": 1084
+ },
+ "core-open5gs": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 825,
+  "authors_12m": 53,
+  "ai_12m": 9
+ },
+ "ran-oai": {
+  "status": "active",
+  "last_commit": "2026-12-19",
+  "commits_12m": 5143,
+  "authors_12m": 120,
+  "ai_12m": 821
+ },
+ "c16-openbsc": {
+  "status": "continued",
+  "last_commit": "2024-05-28",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "ran-openbts": {
+  "status": "abandoned",
+  "last_commit": "2021-02-10",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "ran-openbts-umts": {
+  "status": "abandoned",
+  "last_commit": "2021-02-10",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "exp-capif": {
+  "status": "active",
+  "last_commit": "2026-12-10",
+  "commits_12m": 259,
+  "authors_12m": 12,
+  "ai_12m": 0
+ },
+ "ran-openlte": {
+  "status": "abandoned",
+  "last_commit": "2021-02-14",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "ric-openrangym": {
+  "status": "abandoned",
+  "last_commit": "2025-12-11",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "ims-opensips": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 3332,
+  "authors_12m": 74,
+  "ai_12m": 80
+ },
+ "ims-osmoepdg": {
+  "status": "active",
+  "last_commit": "2026-12-17",
+  "commits_12m": 21,
+  "authors_12m": 3,
+  "ai_12m": 0
+ },
+ "core-osmo": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 443,
+  "authors_12m": 16,
+  "ai_12m": 0
+ },
+ "ran-osmo": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 236,
+  "authors_12m": 14,
+  "ai_12m": 0
+ },
+ "c16-osmocombb": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 51,
+  "authors_12m": 6,
+  "ai_12m": 0
+ },
+ "proto-pycrate": {
+  "status": "abandoned",
+  "last_commit": "2024-03-08",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "core-pyhss": {
+  "status": "active",
+  "last_commit": "2026-11-23",
+  "commits_12m": 123,
+  "authors_12m": 12,
+  "ai_12m": 16
+ },
+ "sim-pysim": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 672,
+  "authors_12m": 16,
+  "ai_12m": 0
+ },
+ "ims-restcomm": {
+  "status": "abandoned",
+  "last_commit": "2024-01-09",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "ims-rtpengine": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 2691,
+  "authors_12m": 43,
+  "ai_12m": 43
+ },
+ "core-sdcore": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 1191,
+  "authors_12m": 12,
+  "ai_12m": 157
+ },
+ "ric-sdran": {
+  "status": "active",
+  "last_commit": "2026-02-16",
+  "commits_12m": 2,
+  "authors_12m": 1,
+  "ai_12m": 0
+ },
+ "ran-srs4g": {
+  "status": "active",
+  "last_commit": "2026-12-15",
+  "commits_12m": 114,
+  "authors_12m": 10,
+  "ai_12m": 65
+ },
+ "ran-srs5g": {
+  "status": "active",
+  "last_commit": "2026-06-01",
+  "commits_12m": 2,
+  "authors_12m": 2,
+  "ai_12m": 0
+ },
+ "core-travelping": {
+  "status": "active",
+  "last_commit": "2026-04-28",
+  "commits_12m": 6,
+  "authors_12m": 2,
+  "ai_12m": 0
+ },
+ "orch-5gtango": {
+  "status": "abandoned",
+  "last_commit": "2018-08-20",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "orch-cloudify": {
+  "status": "active",
+  "last_commit": "2026-02-17",
+  "commits_12m": 1,
+  "authors_12m": 1,
+  "ai_12m": 0
+ },
+ "orch-cord": {
+  "status": "abandoned",
+  "last_commit": "2020-07-15",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "orch-emco": {
+  "status": "abandoned",
+  "last_commit": "2022-11-18",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "orch-juju": {
+  "status": "active",
+  "last_commit": "2026-12-18",
+  "commits_12m": 6285,
+  "authors_12m": 66,
+  "ai_12m": 124
+ },
+ "orch-katana": {
+  "status": "active",
+  "last_commit": "2026-07-21",
+  "commits_12m": 36,
+  "authors_12m": 5,
+  "ai_12m": 1
+ },
+ "orch-nephio": {
+  "status": "active",
+  "last_commit": "2026-10-13",
+  "commits_12m": 38,
+  "authors_12m": 7,
+  "ai_12m": 1
+ },
+ "orch-onap": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 1085,
+  "authors_12m": 18,
+  "ai_12m": 39
+ },
+ "orch-openbaton": {
+  "status": "abandoned",
+  "last_commit": "2019-05-22",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "orch-openslice": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 51,
+  "authors_12m": 4,
+  "ai_12m": 0
+ },
+ "orch-opnfv": {
+  "status": "abandoned",
+  "last_commit": "2025-10-17",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "orch-osm": {
+  "status": "active",
+  "last_commit": "2026-12-20",
+  "commits_12m": 178,
+  "authors_12m": 6,
+  "ai_12m": 2
+ },
+ "orch-sylva": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 7595,
+  "authors_12m": 81,
+  "ai_12m": 61
+ },
+ "orch-tacker": {
+  "status": "active",
+  "last_commit": "2026-12-09",
+  "commits_12m": 57,
+  "authors_12m": 11,
+  "ai_12m": 0
+ },
+ "orch-tfs": {
+  "status": "active",
+  "last_commit": "2026-12-21",
+  "commits_12m": 975,
+  "authors_12m": 13,
+  "ai_12m": 31
+ },
+ "orch-xgvela": {
+  "status": "abandoned",
+  "last_commit": "2021-11-25",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "dp-dpdk": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 5606,
+  "authors_12m": 287,
+  "ai_12m": 0
+ },
+ "dp-vpp": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 3303,
+  "authors_12m": 126,
+  "ai_12m": 17
+ },
+ "c16-netmap": {
+  "status": "active",
+  "last_commit": "2026-10-26",
+  "commits_12m": 30,
+  "authors_12m": 6,
+  "ai_12m": 0
+ },
+ "dp-ovs": {
+  "status": "active",
+  "last_commit": "2026-12-18",
+  "commits_12m": 1345,
+  "authors_12m": 46,
+  "ai_12m": 144
+ },
+ "c16-odp": {
+  "status": "active",
+  "last_commit": "2026-12-11",
+  "commits_12m": 381,
+  "authors_12m": 9,
+  "ai_12m": 0
+ },
+ "c16-pfring": {
+  "status": "active",
+  "last_commit": "2026-12-10",
+  "commits_12m": 153,
+  "authors_12m": 6,
+  "ai_12m": 0
+ },
+ "hw-bladerf": {
+  "status": "active",
+  "last_commit": "2026-12-19",
+  "commits_12m": 788,
+  "authors_12m": 4,
+  "ai_12m": 0
+ },
+ "hw-gnuradio": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 354,
+  "authors_12m": 53,
+  "ai_12m": 0
+ },
+ "c16-hackrf": {
+  "status": "active",
+  "last_commit": "2026-12-18",
+  "commits_12m": 405,
+  "authors_12m": 10,
+  "ai_12m": 0
+ },
+ "hw-lime": {
+  "status": "active",
+  "last_commit": "2026-11-08",
+  "commits_12m": 10,
+  "authors_12m": 4,
+  "ai_12m": 0
+ },
+ "hw-opencellular": {
+  "status": "abandoned",
+  "last_commit": "2022-12-07",
+  "commits_12m": 0,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "c16-rtlsdr": {
+  "status": "active",
+  "last_commit": "2026-08-11",
+  "commits_12m": 9,
+  "authors_12m": 4,
+  "ai_12m": 0
+ },
+ "c16-terragraph": {
+  "status": "active",
+  "last_commit": "2026-03-04",
+  "commits_12m": 8,
+  "authors_12m": 0,
+  "ai_12m": 0
+ },
+ "hw-uhd": {
+  "status": "active",
+  "last_commit": "2026-12-18",
+  "commits_12m": 858,
+  "authors_12m": 50,
+  "ai_12m": 4
+ },
+ "sim-lena": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 405,
+  "authors_12m": 17,
+  "ai_12m": 71
+ },
+ "lab-aether": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 173,
+  "authors_12m": 8,
+  "ai_12m": 4
+ },
+ "lab-dockeropen5gs": {
+  "status": "active",
+  "last_commit": "2026-11-14",
+  "commits_12m": 62,
+  "authors_12m": 8,
+  "ai_12m": 0
+ },
+ "test-titan": {
+  "status": "active",
+  "last_commit": "2026-12-03",
+  "commits_12m": 62,
+  "authors_12m": 5,
+  "ai_12m": 0
+ },
+ "test-gnbsim": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 176,
+  "authors_12m": 3,
+  "ai_12m": 1
+ },
+ "lab-openverso": {
+  "status": "active",
+  "last_commit": "2026-12-20",
+  "commits_12m": 39,
+  "authors_12m": 2,
+  "ai_12m": 6
+ },
+ "test-packetrusher": {
+  "status": "active",
+  "last_commit": "2026-10-08",
+  "commits_12m": 62,
+  "authors_12m": 5,
+  "ai_12m": 23
+ },
+ "sim-simu5g": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 1669,
+  "authors_12m": 7,
+  "ai_12m": 0
+ },
+ "test-sipp": {
+  "status": "active",
+  "last_commit": "2026-12-22",
+  "commits_12m": 592,
+  "authors_12m": 8,
+  "ai_12m": 538
+ },
+ "test-ueransim": {
+  "status": "active",
+  "last_commit": "2026-12-09",
+  "commits_12m": 68,
+  "authors_12m": 13,
+  "ai_12m": 3
+ }
+}

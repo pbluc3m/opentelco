@@ -10,16 +10,16 @@
    "https://github.com/ceph/ceph.git"
   ],
   "first_commit": "2001-04-29",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 268065,
-  "commits_12m": 12529,
-  "authors_12m": 368,
+  "commits": 268171,
+  "commits_12m": 12629,
+  "authors_12m": 369,
   "bot_12m": 9,
-  "ai_12m": 1762,
-  "commits_90d": 3838,
-  "ai_90d": 1352,
+  "ai_12m": 1833,
+  "commits_90d": 3864,
+  "ai_90d": 1418,
   "active_2016": true,
   "yearly": {
    "2001": 4,
@@ -45,7 +45,7 @@
    "2023": 13212,
    "2024": 13599,
    "2025": 12610,
-   "2026": 12497
+   "2026": 12603
   }
  },
  {
@@ -59,7 +59,7 @@
   ],
   "first_commit": "2013-11-28",
   "last_commit": "2019-03-12",
-  "days_since_last": 2840,
+  "days_since_last": 2842,
   "status": "abandoned",
   "commits": 521,
   "commits_12m": 0,
@@ -90,15 +90,15 @@
    "https://github.com/apache/cloudstack.git"
   ],
   "first_commit": "2010-08-11",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 51384,
-  "commits_12m": 1620,
-  "authors_12m": 123,
-  "bot_12m": 78,
+  "commits": 51394,
+  "commits_12m": 1626,
+  "authors_12m": 122,
+  "bot_12m": 76,
   "ai_12m": 105,
-  "commits_90d": 673,
+  "commits_90d": 687,
   "ai_90d": 83,
   "active_2016": true,
   "yearly": {
@@ -118,7 +118,7 @@
    "2023": 908,
    "2024": 1029,
    "2025": 952,
-   "2026": 1608
+   "2026": 1618
   }
  },
  {
@@ -131,16 +131,16 @@
    "https://github.com/moby/moby.git"
   ],
   "first_commit": "2013-01-19",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 43873,
-  "commits_12m": 2508,
+  "commits": 43874,
+  "commits_12m": 2507,
   "authors_12m": 144,
   "bot_12m": 331,
   "ai_12m": 118,
-  "commits_90d": 737,
-  "ai_90d": 38,
+  "commits_90d": 712,
+  "ai_90d": 36,
   "active_2016": true,
   "yearly": {
    "2013": 3720,
@@ -156,7 +156,7 @@
    "2023": 2698,
    "2024": 2725,
    "2025": 3427,
-   "2026": 2495
+   "2026": 2496
   }
  },
  {
@@ -170,7 +170,7 @@
   ],
   "first_commit": "2009-01-07",
   "last_commit": "2017-11-08",
-  "days_since_last": 3329,
+  "days_since_last": 3331,
   "status": "abandoned",
   "commits": 20167,
   "commits_12m": 0,
@@ -202,15 +202,15 @@
    "https://github.com/facebook/fboss.git"
   ],
   "first_commit": "2015-03-09",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 51682,
-  "commits_12m": 10081,
-  "authors_12m": 354,
+  "commits": 51707,
+  "commits_12m": 10087,
+  "authors_12m": 356,
   "bot_12m": 55,
   "ai_12m": 13,
-  "commits_90d": 3395,
+  "commits_90d": 3362,
   "ai_90d": 6,
   "active_2016": true,
   "yearly": {
@@ -225,7 +225,7 @@
    "2023": 6922,
    "2024": 6685,
    "2025": 7766,
-   "2026": 10021
+   "2026": 10046
   }
  },
  {
@@ -239,15 +239,15 @@
    "https://github.com/kubernetes/kubernetes.git"
   ],
   "first_commit": "2014-06-06",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 97986,
-  "commits_12m": 6870,
-  "authors_12m": 706,
+  "commits": 98003,
+  "commits_12m": 6879,
+  "authors_12m": 709,
   "bot_12m": 0,
   "ai_12m": 15,
-  "commits_90d": 2005,
+  "commits_90d": 1988,
   "ai_90d": 2,
   "active_2016": true,
   "yearly": {
@@ -263,7 +263,7 @@
    "2023": 5706,
    "2024": 4973,
    "2025": 5044,
-   "2026": 6840
+   "2026": 6857
   }
  },
  {
@@ -277,16 +277,16 @@
    "https://github.com/kubevirt/kubevirt.git"
   ],
   "first_commit": "2016-08-11",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 26813,
-  "commits_12m": 4290,
-  "authors_12m": 163,
+  "commits": 26844,
+  "commits_12m": 4320,
+  "authors_12m": 164,
   "bot_12m": 1,
-  "ai_12m": 2038,
-  "commits_90d": 1332,
-  "ai_90d": 737,
+  "ai_12m": 2058,
+  "commits_90d": 1335,
+  "ai_90d": 741,
   "active_2016": true,
   "yearly": {
    "2016": 210,
@@ -299,7 +299,7 @@
    "2023": 2475,
    "2024": 3768,
    "2025": 3416,
-   "2026": 4249
+   "2026": 4280
   }
  },
  {
@@ -313,7 +313,7 @@
   ],
   "first_commit": "2008-08-06",
   "last_commit": "2026-11-29",
-  "days_since_last": 21,
+  "days_since_last": 23,
   "status": "active",
   "commits": 16058,
   "commits_12m": 132,
@@ -355,15 +355,15 @@
    "https://github.com/canonical/lxd.git"
   ],
   "first_commit": "2014-03-11",
-  "last_commit": "2026-12-19",
+  "last_commit": "2026-12-21",
   "days_since_last": 1,
   "status": "active",
-  "commits": 80307,
-  "commits_12m": 12530,
-  "authors_12m": 77,
-  "bot_12m": 296,
+  "commits": 80353,
+  "commits_12m": 12559,
+  "authors_12m": 79,
+  "bot_12m": 275,
   "ai_12m": 97,
-  "commits_90d": 4864,
+  "commits_90d": 4865,
   "ai_90d": 30,
   "active_2016": true,
   "yearly": {
@@ -379,7 +379,7 @@
    "2023": 6658,
    "2024": 9266,
    "2025": 15761,
-   "2026": 12513
+   "2026": 12559
   }
  },
  {
@@ -394,9 +394,9 @@
   ],
   "first_commit": "2016-12-13",
   "last_commit": "2026-12-14",
-  "days_since_last": 6,
+  "days_since_last": 8,
   "status": "active",
-  "commits": 1015,
+  "commits": 1016,
   "commits_12m": 85,
   "authors_12m": 26,
   "bot_12m": 4,
@@ -415,7 +415,7 @@
    "2023": 68,
    "2024": 61,
    "2025": 25,
-   "2026": 83
+   "2026": 84
   }
  },
  {
@@ -430,7 +430,7 @@
   ],
   "first_commit": "2014-08-14",
   "last_commit": "2023-03-03",
-  "days_since_last": 1388,
+  "days_since_last": 1390,
   "status": "abandoned",
   "commits": 19604,
   "commits_12m": 0,
@@ -466,7 +466,7 @@
   ],
   "first_commit": "2013-08-24",
   "last_commit": "2024-04-18",
-  "days_since_last": 976,
+  "days_since_last": 978,
   "status": "abandoned",
   "commits": 19638,
   "commits_12m": 0,
@@ -504,14 +504,14 @@
   ],
   "first_commit": "2013-03-22",
   "last_commit": "2026-12-20",
-  "days_since_last": 0,
+  "days_since_last": 2,
   "status": "active",
   "commits": 19733,
   "commits_12m": 1328,
   "authors_12m": 17,
   "bot_12m": 171,
   "ai_12m": 212,
-  "commits_90d": 405,
+  "commits_90d": 369,
   "ai_90d": 89,
   "active_2016": true,
   "yearly": {
@@ -541,15 +541,15 @@
    "https://github.com/OpenNebula/one.git"
   ],
   "first_commit": "2008-06-17",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 27885,
-  "commits_12m": 1037,
-  "authors_12m": 38,
+  "commits": 27900,
+  "commits_12m": 1051,
+  "authors_12m": 39,
   "bot_12m": 1,
   "ai_12m": 0,
-  "commits_90d": 268,
+  "commits_90d": 273,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -571,7 +571,7 @@
    "2023": 1038,
    "2024": 759,
    "2025": 1032,
-   "2026": 1033
+   "2026": 1048
   }
  },
  {
@@ -586,16 +586,16 @@
    "https://github.com/openstack/nova.git"
   ],
   "first_commit": "2010-05-28",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 62955,
-  "commits_12m": 1866,
-  "authors_12m": 103,
+  "commits": 62963,
+  "commits_12m": 1873,
+  "authors_12m": 104,
   "bot_12m": 5,
-  "ai_12m": 681,
-  "commits_90d": 538,
-  "ai_90d": 235,
+  "ai_12m": 684,
+  "commits_90d": 531,
+  "ai_90d": 230,
   "active_2016": true,
   "yearly": {
    "2010": 1956,
@@ -614,7 +614,7 @@
    "2023": 1667,
    "2024": 1431,
    "2025": 1417,
-   "2026": 1859
+   "2026": 1867
   }
  },
  {
@@ -629,7 +629,7 @@
   ],
   "first_commit": "2016-05-12",
   "last_commit": "2016-12-20",
-  "days_since_last": 3652,
+  "days_since_last": 3654,
   "status": "continued",
   "commits": 30,
   "commits_12m": 0,
@@ -654,7 +654,7 @@
   ],
   "first_commit": "2011-12-09",
   "last_commit": "2023-11-02",
-  "days_since_last": 1144,
+  "days_since_last": 1146,
   "status": "abandoned",
   "commits": 3490,
   "commits_12m": 0,
@@ -691,15 +691,15 @@
    "https://github.com/xen-project/xen.git"
   ],
   "first_commit": "2002-11-20",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 60920,
-  "commits_12m": 2741,
+  "commits": 60930,
+  "commits_12m": 2751,
   "authors_12m": 97,
   "bot_12m": 0,
   "ai_12m": 118,
-  "commits_90d": 979,
+  "commits_90d": 925,
   "ai_90d": 118,
   "active_2016": true,
   "yearly": {
@@ -727,7 +727,7 @@
    "2023": 2334,
    "2024": 2363,
    "2025": 2205,
-   "2026": 2732
+   "2026": 2742
   }
  },
  {
@@ -745,15 +745,15 @@
    "https://github.com/camaraproject/SimSwap.git"
   ],
   "first_commit": "2022-02-22",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-19",
+  "days_since_last": 3,
   "status": "active",
-  "commits": 3410,
-  "commits_12m": 539,
-  "authors_12m": 22,
+  "commits": 3412,
+  "commits_12m": 541,
+  "authors_12m": 23,
   "bot_12m": 112,
   "ai_12m": 0,
-  "commits_90d": 232,
+  "commits_90d": 228,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
@@ -761,7 +761,7 @@
    "2023": 664,
    "2024": 913,
    "2025": 884,
-   "2026": 539
+   "2026": 541
   }
  },
  {
@@ -775,21 +775,21 @@
    "https://github.com/ellanetworks/core.git"
   ],
   "first_commit": "2024-05-15",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 1911,
-  "commits_12m": 1192,
+  "commits": 1919,
+  "commits_12m": 1199,
   "authors_12m": 8,
-  "bot_12m": 181,
+  "bot_12m": 182,
   "ai_12m": 3,
-  "commits_90d": 293,
+  "commits_90d": 286,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
    "2024": 203,
    "2025": 523,
-   "2026": 1185
+   "2026": 1193
   }
  },
  {
@@ -804,7 +804,7 @@
   ],
   "first_commit": "2022-12-01",
   "last_commit": "2026-11-03",
-  "days_since_last": 47,
+  "days_since_last": 49,
   "status": "active",
   "commits": 987,
   "commits_12m": 175,
@@ -834,14 +834,14 @@
   ],
   "first_commit": "2022-01-13",
   "last_commit": "2026-11-17",
-  "days_since_last": 33,
+  "days_since_last": 35,
   "status": "active",
   "commits": 1221,
   "commits_12m": 253,
   "authors_12m": 16,
   "bot_12m": 0,
   "ai_12m": 33,
-  "commits_90d": 97,
+  "commits_90d": 96,
   "ai_90d": 26,
   "active_2016": false,
   "yearly": {
@@ -868,14 +868,14 @@
   ],
   "first_commit": "2020-02-07",
   "last_commit": "2026-12-13",
-  "days_since_last": 7,
+  "days_since_last": 9,
   "status": "active",
   "commits": 2618,
   "commits_12m": 882,
   "authors_12m": 45,
   "bot_12m": 20,
   "ai_12m": 27,
-  "commits_90d": 377,
+  "commits_90d": 374,
   "ai_90d": 22,
   "active_2016": false,
   "yearly": {
@@ -900,7 +900,7 @@
   ],
   "first_commit": "2009-08-28",
   "last_commit": "2026-12-16",
-  "days_since_last": 4,
+  "days_since_last": 6,
   "status": "active",
   "commits": 1736,
   "commits_12m": 102,
@@ -942,15 +942,15 @@
    "https://github.com/kamailio/kamailio.git"
   ],
   "first_commit": "2001-09-03",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 56880,
-  "commits_12m": 3926,
-  "authors_12m": 154,
-  "bot_12m": 17,
+  "commits": 56933,
+  "commits_12m": 3977,
+  "authors_12m": 155,
+  "bot_12m": 19,
   "ai_12m": 26,
-  "commits_90d": 1634,
+  "commits_90d": 1651,
   "ai_90d": 7,
   "active_2016": true,
   "yearly": {
@@ -979,7 +979,7 @@
    "2023": 3545,
    "2024": 2573,
    "2025": 2075,
-   "2026": 3922
+   "2026": 3975
   }
  },
  {
@@ -994,10 +994,10 @@
   ],
   "first_commit": "2023-09-21",
   "last_commit": "2026-12-16",
-  "days_since_last": 4,
+  "days_since_last": 6,
   "status": "active",
   "commits": 452,
-  "commits_12m": 32,
+  "commits_12m": 29,
   "authors_12m": 16,
   "bot_12m": 0,
   "ai_12m": 1,
@@ -1024,7 +1024,7 @@
   ],
   "first_commit": "2019-02-23",
   "last_commit": "2026-07-11",
-  "days_since_last": 162,
+  "days_since_last": 164,
   "status": "active",
   "commits": 13783,
   "commits_12m": 107,
@@ -1057,7 +1057,7 @@
   ],
   "first_commit": "2025-12-03",
   "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "days_since_last": 3,
   "status": "active",
   "commits": 10,
   "commits_12m": 7,
@@ -1086,7 +1086,7 @@
   ],
   "first_commit": "2019-05-14",
   "last_commit": "2026-10-21",
-  "days_since_last": 60,
+  "days_since_last": 62,
   "status": "active",
   "commits": 734,
   "commits_12m": 4,
@@ -1124,7 +1124,7 @@
   ],
   "first_commit": "2019-03-21",
   "last_commit": "2026-10-21",
-  "days_since_last": 60,
+  "days_since_last": 62,
   "status": "active",
   "commits": 2034,
   "commits_12m": 37,
@@ -1159,16 +1159,16 @@
    "https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-upf.git"
   ],
   "first_commit": "2019-03-20",
-  "last_commit": "2026-12-17",
-  "days_since_last": 3,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 5243,
-  "commits_12m": 550,
+  "commits": 5246,
+  "commits_12m": 553,
   "authors_12m": 13,
   "bot_12m": 0,
-  "ai_12m": 112,
-  "commits_90d": 117,
-  "ai_90d": 92,
+  "ai_12m": 115,
+  "commits_90d": 102,
+  "ai_90d": 81,
   "active_2016": false,
   "yearly": {
    "2019": 173,
@@ -1178,7 +1178,7 @@
    "2023": 972,
    "2024": 795,
    "2025": 620,
-   "2026": 550
+   "2026": 553
   }
  },
  {
@@ -1194,16 +1194,16 @@
    "https://gitlab.com/ocudu/ocudu.git"
   ],
   "first_commit": "2021-11-25",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 22845,
-  "commits_12m": 6217,
-  "authors_12m": 67,
+  "commits": 22931,
+  "commits_12m": 6278,
+  "authors_12m": 68,
   "bot_12m": 0,
-  "ai_12m": 1021,
-  "commits_90d": 2429,
-  "ai_90d": 875,
+  "ai_12m": 1084,
+  "commits_90d": 2431,
+  "ai_90d": 933,
   "active_2016": false,
   "yearly": {
    "2021": 4,
@@ -1211,7 +1211,7 @@
    "2023": 5475,
    "2024": 4200,
    "2025": 3550,
-   "2026": 6178
+   "2026": 6264
   }
  },
  {
@@ -1225,16 +1225,16 @@
    "https://github.com/open5gs/open5gs.git"
   ],
   "first_commit": "2017-02-01",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 5608,
-  "commits_12m": 806,
+  "commits": 5628,
+  "commits_12m": 825,
   "authors_12m": 53,
   "bot_12m": 0,
-  "ai_12m": 7,
-  "commits_90d": 449,
-  "ai_90d": 0,
+  "ai_12m": 9,
+  "commits_90d": 452,
+  "ai_90d": 2,
   "active_2016": false,
   "yearly": {
    "2017": 1558,
@@ -1246,7 +1246,7 @@
    "2023": 424,
    "2024": 328,
    "2025": 256,
-   "2026": 798
+   "2026": 818
   }
  },
  {
@@ -1262,15 +1262,15 @@
   ],
   "first_commit": "2013-06-25",
   "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "days_since_last": 3,
   "status": "active",
   "commits": 49815,
-  "commits_12m": 5156,
-  "authors_12m": 121,
+  "commits_12m": 5143,
+  "authors_12m": 120,
   "bot_12m": 3,
   "ai_12m": 821,
-  "commits_90d": 1295,
-  "ai_90d": 635,
+  "commits_90d": 1272,
+  "ai_90d": 626,
   "active_2016": true,
   "yearly": {
    "2013": 669,
@@ -1302,7 +1302,7 @@
   ],
   "first_commit": "2008-12-23",
   "last_commit": "2024-05-28",
-  "days_since_last": 936,
+  "days_since_last": 938,
   "status": "continued",
   "commits": 9864,
   "commits_12m": 0,
@@ -1344,7 +1344,7 @@
   ],
   "first_commit": "2011-10-01",
   "last_commit": "2021-02-10",
-  "days_since_last": 2139,
+  "days_since_last": 2141,
   "status": "abandoned",
   "commits": 436,
   "commits_12m": 0,
@@ -1377,7 +1377,7 @@
   ],
   "first_commit": "2014-07-22",
   "last_commit": "2021-02-10",
-  "days_since_last": 2139,
+  "days_since_last": 2141,
   "status": "abandoned",
   "commits": 17,
   "commits_12m": 0,
@@ -1407,14 +1407,14 @@
   ],
   "first_commit": "2023-12-18",
   "last_commit": "2026-12-10",
-  "days_since_last": 10,
+  "days_since_last": 12,
   "status": "active",
   "commits": 1088,
   "commits_12m": 259,
   "authors_12m": 12,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 54,
+  "commits_90d": 53,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
@@ -1436,7 +1436,7 @@
   ],
   "first_commit": "2011-12-31",
   "last_commit": "2021-02-14",
-  "days_since_last": 2135,
+  "days_since_last": 2137,
   "status": "abandoned",
   "commits": 66,
   "commits_12m": 0,
@@ -1470,7 +1470,7 @@
   ],
   "first_commit": "2021-07-13",
   "last_commit": "2025-12-11",
-  "days_since_last": 374,
+  "days_since_last": 376,
   "status": "abandoned",
   "commits": 48,
   "commits_12m": 0,
@@ -1499,16 +1499,16 @@
    "https://github.com/OpenSIPS/opensips.git"
   ],
   "first_commit": "2005-06-13",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 33765,
-  "commits_12m": 3305,
+  "commits": 33794,
+  "commits_12m": 3332,
   "authors_12m": 74,
   "bot_12m": 0,
-  "ai_12m": 79,
-  "commits_90d": 934,
-  "ai_90d": 38,
+  "ai_12m": 80,
+  "commits_90d": 954,
+  "ai_90d": 39,
   "active_2016": true,
   "yearly": {
    "2005": 444,
@@ -1532,7 +1532,7 @@
    "2023": 1574,
    "2024": 1448,
    "2025": 1074,
-   "2026": 3301
+   "2026": 3330
   }
  },
  {
@@ -1546,22 +1546,22 @@
    "https://gitea.osmocom.org/erlang/osmo-epdg.git"
   ],
   "first_commit": "2023-05-20",
-  "last_commit": "2026-12-16",
-  "days_since_last": 4,
+  "last_commit": "2026-12-17",
+  "days_since_last": 5,
   "status": "active",
-  "commits": 235,
-  "commits_12m": 14,
+  "commits": 242,
+  "commits_12m": 21,
   "authors_12m": 3,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 11,
+  "commits_90d": 18,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
    "2023": 58,
    "2024": 137,
    "2025": 26,
-   "2026": 14
+   "2026": 21
   }
  },
  {
@@ -1579,15 +1579,15 @@
    "https://github.com/osmocom/osmo-sgsn.git"
   ],
   "first_commit": "2002-12-16",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 14215,
-  "commits_12m": 438,
+  "commits": 14220,
+  "commits_12m": 443,
   "authors_12m": 16,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 116,
+  "commits_90d": 119,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -1613,7 +1613,7 @@
    "2023": 446,
    "2024": 604,
    "2025": 536,
-   "2026": 429
+   "2026": 434
   }
  },
  {
@@ -1631,15 +1631,15 @@
    "https://github.com/osmocom/osmo-trx.git"
   ],
   "first_commit": "2008-12-23",
-  "last_commit": "2026-12-17",
-  "days_since_last": 3,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 19572,
-  "commits_12m": 225,
+  "commits": 19583,
+  "commits_12m": 236,
   "authors_12m": 14,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 29,
+  "commits_90d": 39,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -1661,7 +1661,7 @@
    "2023": 1134,
    "2024": 370,
    "2025": 220,
-   "2026": 224
+   "2026": 235
   }
  },
  {
@@ -1675,15 +1675,15 @@
    "https://github.com/osmocom/osmocom-bb.git"
   ],
   "first_commit": "2008-12-23",
-  "last_commit": "2026-12-11",
-  "days_since_last": 9,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 4865,
-  "commits_12m": 47,
-  "authors_12m": 4,
+  "commits": 4869,
+  "commits_12m": 51,
+  "authors_12m": 6,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 17,
+  "commits_90d": 21,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -1705,7 +1705,7 @@
    "2023": 375,
    "2024": 76,
    "2025": 63,
-   "2026": 47
+   "2026": 51
   }
  },
  {
@@ -1720,7 +1720,7 @@
   ],
   "first_commit": "2017-07-04",
   "last_commit": "2024-03-08",
-  "days_since_last": 1017,
+  "days_since_last": 1019,
   "status": "abandoned",
   "commits": 1046,
   "commits_12m": 0,
@@ -1753,7 +1753,7 @@
   ],
   "first_commit": "2019-06-16",
   "last_commit": "2026-11-23",
-  "days_since_last": 27,
+  "days_since_last": 29,
   "status": "active",
   "commits": 1330,
   "commits_12m": 123,
@@ -1786,15 +1786,15 @@
    "https://github.com/osmocom/simtrace2.git"
   ],
   "first_commit": "2009-12-27",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 3633,
-  "commits_12m": 667,
-  "authors_12m": 15,
+  "commits": 3638,
+  "commits_12m": 672,
+  "authors_12m": 16,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 209,
+  "commits_90d": 213,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -1815,7 +1815,7 @@
    "2023": 274,
    "2024": 503,
    "2025": 182,
-   "2026": 660
+   "2026": 665
   }
  },
  {
@@ -1831,7 +1831,7 @@
   ],
   "first_commit": "2008-10-12",
   "last_commit": "2024-01-09",
-  "days_since_last": 1076,
+  "days_since_last": 1078,
   "status": "abandoned",
   "commits": 5493,
   "commits_12m": 0,
@@ -1871,15 +1871,15 @@
    "https://github.com/sipwise/rtpengine.git"
   ],
   "first_commit": "2011-03-11",
-  "last_commit": "2026-12-20",
-  "days_since_last": 0,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 13679,
-  "commits_12m": 2687,
+  "commits": 13684,
+  "commits_12m": 2691,
   "authors_12m": 43,
   "bot_12m": 152,
   "ai_12m": 43,
-  "commits_90d": 1004,
+  "commits_90d": 1009,
   "ai_90d": 42,
   "active_2016": true,
   "yearly": {
@@ -1898,7 +1898,7 @@
    "2023": 1469,
    "2024": 1362,
    "2025": 2066,
-   "2026": 2686
+   "2026": 2691
   }
  },
  {
@@ -1916,16 +1916,16 @@
    "https://github.com/omec-project/upf.git"
   ],
   "first_commit": "2018-12-20",
-  "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 3496,
-  "commits_12m": 1175,
+  "commits": 3512,
+  "commits_12m": 1191,
   "authors_12m": 12,
-  "bot_12m": 569,
-  "ai_12m": 153,
-  "commits_90d": 429,
-  "ai_90d": 109,
+  "bot_12m": 573,
+  "ai_12m": 157,
+  "commits_90d": 435,
+  "ai_90d": 107,
   "active_2016": false,
   "yearly": {
    "2018": 13,
@@ -1936,7 +1936,7 @@
    "2023": 161,
    "2024": 542,
    "2025": 479,
-   "2026": 1175
+   "2026": 1191
   }
  },
  {
@@ -1953,7 +1953,7 @@
   ],
   "first_commit": "2020-08-26",
   "last_commit": "2026-02-16",
-  "days_since_last": 307,
+  "days_since_last": 309,
   "status": "active",
   "commits": 892,
   "commits_12m": 2,
@@ -1985,7 +1985,7 @@
   ],
   "first_commit": "2014-01-28",
   "last_commit": "2026-12-15",
-  "days_since_last": 5,
+  "days_since_last": 7,
   "status": "active",
   "commits": 10105,
   "commits_12m": 114,
@@ -2025,7 +2025,7 @@
   ],
   "first_commit": "2021-11-25",
   "last_commit": "2026-06-01",
-  "days_since_last": 202,
+  "days_since_last": 204,
   "status": "active",
   "commits": 16438,
   "commits_12m": 2,
@@ -2057,7 +2057,7 @@
   ],
   "first_commit": "2015-10-30",
   "last_commit": "2026-04-28",
-  "days_since_last": 236,
+  "days_since_last": 238,
   "status": "active",
   "commits": 2152,
   "commits_12m": 6,
@@ -2092,7 +2092,7 @@
   ],
   "first_commit": "2016-02-18",
   "last_commit": "2018-08-20",
-  "days_since_last": 3044,
+  "days_since_last": 3046,
   "status": "abandoned",
   "commits": 598,
   "commits_12m": 0,
@@ -2119,7 +2119,7 @@
   ],
   "first_commit": "2012-12-16",
   "last_commit": "2026-02-17",
-  "days_since_last": 306,
+  "days_since_last": 308,
   "status": "active",
   "commits": 9878,
   "commits_12m": 1,
@@ -2159,7 +2159,7 @@
   ],
   "first_commit": "2013-03-23",
   "last_commit": "2020-07-15",
-  "days_since_last": 2349,
+  "days_since_last": 2351,
   "status": "abandoned",
   "commits": 10787,
   "commits_12m": 0,
@@ -2192,7 +2192,7 @@
   ],
   "first_commit": "2021-09-29",
   "last_commit": "2022-11-18",
-  "days_since_last": 1493,
+  "days_since_last": 1495,
   "status": "abandoned",
   "commits": 381,
   "commits_12m": 0,
@@ -2218,14 +2218,14 @@
   ],
   "first_commit": "2011-08-23",
   "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "days_since_last": 4,
   "status": "active",
   "commits": 75389,
   "commits_12m": 6285,
   "authors_12m": 66,
   "bot_12m": 116,
   "ai_12m": 124,
-  "commits_90d": 2017,
+  "commits_90d": 1981,
   "ai_90d": 91,
   "active_2016": true,
   "yearly": {
@@ -2258,7 +2258,7 @@
   ],
   "first_commit": "2019-04-17",
   "last_commit": "2026-07-21",
-  "days_since_last": 152,
+  "days_since_last": 154,
   "status": "active",
   "commits": 499,
   "commits_12m": 36,
@@ -2292,7 +2292,7 @@
   ],
   "first_commit": "2022-08-02",
   "last_commit": "2026-10-13",
-  "days_since_last": 68,
+  "days_since_last": 70,
   "status": "active",
   "commits": 506,
   "commits_12m": 38,
@@ -2323,16 +2323,16 @@
    "https://github.com/onap/so.git"
   ],
   "first_commit": "2017-01-30",
-  "last_commit": "2026-12-16",
-  "days_since_last": 4,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 11860,
-  "commits_12m": 1080,
+  "commits": 11868,
+  "commits_12m": 1085,
   "authors_12m": 18,
   "bot_12m": 123,
   "ai_12m": 39,
-  "commits_90d": 542,
-  "ai_90d": 12,
+  "commits_90d": 530,
+  "ai_90d": 9,
   "active_2016": false,
   "yearly": {
    "2017": 1212,
@@ -2344,7 +2344,7 @@
    "2023": 857,
    "2024": 561,
    "2025": 536,
-   "2026": 1076
+   "2026": 1084
   }
  },
  {
@@ -2358,7 +2358,7 @@
   ],
   "first_commit": "2015-04-27",
   "last_commit": "2019-05-22",
-  "days_since_last": 2769,
+  "days_since_last": 2771,
   "status": "abandoned",
   "commits": 4160,
   "commits_12m": 0,
@@ -2386,22 +2386,22 @@
    "https://labs.etsi.org/rep/osl/code/org.etsi.osl.main.git"
   ],
   "first_commit": "2023-11-06",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 243,
-  "commits_12m": 49,
+  "commits": 246,
+  "commits_12m": 51,
   "authors_12m": 4,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 23,
+  "commits_90d": 26,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
    "2023": 57,
    "2024": 83,
    "2025": 56,
-   "2026": 47
+   "2026": 50
   }
  },
  {
@@ -2417,7 +2417,7 @@
   ],
   "first_commit": "2015-02-16",
   "last_commit": "2025-10-17",
-  "days_since_last": 429,
+  "days_since_last": 431,
   "status": "abandoned",
   "commits": 9143,
   "commits_12m": 0,
@@ -2456,11 +2456,11 @@
   ],
   "first_commit": "2015-02-27",
   "last_commit": "2026-12-20",
-  "days_since_last": 0,
+  "days_since_last": 2,
   "status": "active",
   "commits": 3335,
-  "commits_12m": 179,
-  "authors_12m": 7,
+  "commits_12m": 178,
+  "authors_12m": 6,
   "bot_12m": 0,
   "ai_12m": 2,
   "commits_90d": 27,
@@ -2492,22 +2492,22 @@
    "https://gitlab.com/sylva-projects/sylva-core.git"
   ],
   "first_commit": "2023-02-08",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 19581,
-  "commits_12m": 7543,
+  "commits": 19634,
+  "commits_12m": 7595,
   "authors_12m": 81,
-  "bot_12m": 1281,
-  "ai_12m": 47,
-  "commits_90d": 2204,
-  "ai_90d": 24,
+  "bot_12m": 1293,
+  "ai_12m": 61,
+  "commits_90d": 2215,
+  "ai_90d": 38,
   "active_2016": false,
   "yearly": {
    "2023": 3025,
    "2024": 3528,
    "2025": 5498,
-   "2026": 7530
+   "2026": 7583
   }
  },
  {
@@ -2522,14 +2522,14 @@
   ],
   "first_commit": "2014-06-27",
   "last_commit": "2026-12-09",
-  "days_since_last": 11,
+  "days_since_last": 13,
   "status": "active",
   "commits": 2201,
   "commits_12m": 57,
   "authors_12m": 11,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 7,
+  "commits_90d": 6,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -2559,15 +2559,15 @@
    "https://labs.etsi.org/rep/tfs/controller.git"
   ],
   "first_commit": "2021-06-11",
-  "last_commit": "2026-12-17",
-  "days_since_last": 3,
+  "last_commit": "2026-12-21",
+  "days_since_last": 1,
   "status": "active",
-  "commits": 6792,
-  "commits_12m": 976,
+  "commits": 6791,
+  "commits_12m": 975,
   "authors_12m": 13,
   "bot_12m": 0,
   "ai_12m": 31,
-  "commits_90d": 211,
+  "commits_90d": 213,
   "ai_90d": 24,
   "active_2016": false,
   "yearly": {
@@ -2576,7 +2576,7 @@
    "2023": 1387,
    "2024": 1492,
    "2025": 1445,
-   "2026": 976
+   "2026": 975
   }
  },
  {
@@ -2591,7 +2591,7 @@
   ],
   "first_commit": "2020-01-17",
   "last_commit": "2021-11-25",
-  "days_since_last": 1851,
+  "days_since_last": 1853,
   "status": "abandoned",
   "commits": 110,
   "commits_12m": 0,
@@ -2617,12 +2617,12 @@
    "https://github.com/DPDK/dpdk.git"
   ],
   "first_commit": "2013-03-07",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 57675,
-  "commits_12m": 5593,
-  "authors_12m": 286,
+  "commits": 57688,
+  "commits_12m": 5606,
+  "authors_12m": 287,
   "bot_12m": 0,
   "ai_12m": 0,
   "commits_90d": 2040,
@@ -2642,7 +2642,7 @@
    "2023": 5151,
    "2024": 5058,
    "2025": 4228,
-   "2026": 5382
+   "2026": 5395
   }
  },
  {
@@ -2656,15 +2656,15 @@
    "https://github.com/FDio/vpp.git"
   ],
   "first_commit": "2015-12-08",
-  "last_commit": "2026-12-20",
+  "last_commit": "2026-12-22",
   "days_since_last": 0,
   "status": "active",
-  "commits": 20411,
-  "commits_12m": 3289,
-  "authors_12m": 125,
+  "commits": 20440,
+  "commits_12m": 3303,
+  "authors_12m": 126,
   "bot_12m": 0,
   "ai_12m": 17,
-  "commits_90d": 1928,
+  "commits_90d": 1947,
   "ai_90d": 14,
   "active_2016": true,
   "yearly": {
@@ -2679,7 +2679,7 @@
    "2023": 857,
    "2024": 834,
    "2025": 1113,
-   "2026": 3259
+   "2026": 3288
   }
  },
  {
@@ -2693,7 +2693,7 @@
   ],
   "first_commit": "2013-03-12",
   "last_commit": "2026-10-26",
-  "days_since_last": 55,
+  "days_since_last": 57,
   "status": "active",
   "commits": 4669,
   "commits_12m": 30,
@@ -2732,7 +2732,7 @@
   ],
   "first_commit": "2008-03-04",
   "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "days_since_last": 4,
   "status": "active",
   "commits": 32467,
   "commits_12m": 1345,
@@ -2776,14 +2776,14 @@
   ],
   "first_commit": "2013-11-18",
   "last_commit": "2026-12-11",
-  "days_since_last": 9,
+  "days_since_last": 11,
   "status": "active",
   "commits": 11209,
-  "commits_12m": 390,
+  "commits_12m": 381,
   "authors_12m": 9,
   "bot_12m": 1,
   "ai_12m": 0,
-  "commits_90d": 121,
+  "commits_90d": 116,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -2814,14 +2814,14 @@
   ],
   "first_commit": "2015-05-04",
   "last_commit": "2026-12-10",
-  "days_since_last": 10,
+  "days_since_last": 12,
   "status": "active",
   "commits": 4523,
-  "commits_12m": 155,
+  "commits_12m": 153,
   "authors_12m": 6,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 38,
+  "commits_90d": 37,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -2850,7 +2850,7 @@
   ],
   "first_commit": "2013-02-19",
   "last_commit": "2026-12-19",
-  "days_since_last": 1,
+  "days_since_last": 3,
   "status": "active",
   "commits": 4822,
   "commits_12m": 788,
@@ -2887,15 +2887,15 @@
    "https://github.com/gnuradio/gnuradio.git"
   ],
   "first_commit": "2006-08-03",
-  "last_commit": "2026-12-11",
-  "days_since_last": 9,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 15160,
-  "commits_12m": 353,
+  "commits": 15161,
+  "commits_12m": 354,
   "authors_12m": 53,
   "bot_12m": 0,
   "ai_12m": 0,
-  "commits_90d": 89,
+  "commits_90d": 90,
   "ai_90d": 0,
   "active_2016": true,
   "yearly": {
@@ -2919,7 +2919,7 @@
    "2023": 542,
    "2024": 417,
    "2025": 344,
-   "2026": 351
+   "2026": 352
   }
  },
  {
@@ -2933,7 +2933,7 @@
   ],
   "first_commit": "2012-03-10",
   "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "days_since_last": 4,
   "status": "active",
   "commits": 2955,
   "commits_12m": 405,
@@ -2972,7 +2972,7 @@
   ],
   "first_commit": "2015-07-07",
   "last_commit": "2026-11-08",
-  "days_since_last": 42,
+  "days_since_last": 44,
   "status": "active",
   "commits": 3063,
   "commits_12m": 10,
@@ -3009,7 +3009,7 @@
   ],
   "first_commit": "2003-04-15",
   "last_commit": "2022-12-07",
-  "days_since_last": 1474,
+  "days_since_last": 1476,
   "status": "abandoned",
   "commits": 40185,
   "commits_12m": 0,
@@ -3053,7 +3053,7 @@
   ],
   "first_commit": "2012-03-11",
   "last_commit": "2026-08-11",
-  "days_since_last": 131,
+  "days_since_last": 133,
   "status": "active",
   "commits": 421,
   "commits_12m": 9,
@@ -3093,7 +3093,7 @@
   ],
   "first_commit": "2022-06-29",
   "last_commit": "2026-03-04",
-  "days_since_last": 291,
+  "days_since_last": 293,
   "status": "active",
   "commits": 76,
   "commits_12m": 8,
@@ -3121,14 +3121,14 @@
   ],
   "first_commit": "2006-08-03",
   "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "days_since_last": 4,
   "status": "active",
   "commits": 13525,
-  "commits_12m": 859,
+  "commits_12m": 858,
   "authors_12m": 50,
   "bot_12m": 0,
   "ai_12m": 4,
-  "commits_90d": 235,
+  "commits_90d": 230,
   "ai_90d": 4,
   "active_2016": true,
   "yearly": {
@@ -3166,16 +3166,16 @@
    "https://gitlab.com/cttc-lena/nr.git"
   ],
   "first_commit": "2018-10-24",
-  "last_commit": "2026-12-15",
-  "days_since_last": 5,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 3161,
-  "commits_12m": 404,
+  "commits": 3162,
+  "commits_12m": 405,
   "authors_12m": 17,
   "bot_12m": 0,
-  "ai_12m": 70,
+  "ai_12m": 71,
   "commits_90d": 137,
-  "ai_90d": 24,
+  "ai_90d": 25,
   "active_2016": false,
   "yearly": {
    "2018": 135,
@@ -3186,7 +3186,7 @@
    "2023": 128,
    "2024": 436,
    "2025": 293,
-   "2026": 402
+   "2026": 403
   }
  },
  {
@@ -3201,11 +3201,11 @@
    "https://github.com/opennetworkinglab/aether-onramp.git"
   ],
   "first_commit": "2023-07-03",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 423,
-  "commits_12m": 172,
+  "commits": 424,
+  "commits_12m": 173,
   "authors_12m": 8,
   "bot_12m": 3,
   "ai_12m": 4,
@@ -3216,7 +3216,7 @@
    "2023": 102,
    "2024": 111,
    "2025": 38,
-   "2026": 172
+   "2026": 173
   }
  },
  {
@@ -3231,7 +3231,7 @@
   ],
   "first_commit": "2019-07-10",
   "last_commit": "2026-11-14",
-  "days_since_last": 36,
+  "days_since_last": 38,
   "status": "active",
   "commits": 570,
   "commits_12m": 62,
@@ -3265,7 +3265,7 @@
   ],
   "first_commit": "2014-09-08",
   "last_commit": "2026-12-03",
-  "days_since_last": 17,
+  "days_since_last": 19,
   "status": "active",
   "commits": 2139,
   "commits_12m": 62,
@@ -3303,15 +3303,15 @@
    "https://github.com/omec-project/gnbsim.git"
   ],
   "first_commit": "2021-06-23",
-  "last_commit": "2026-12-18",
-  "days_since_last": 2,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 524,
-  "commits_12m": 174,
+  "commits": 526,
+  "commits_12m": 176,
   "authors_12m": 3,
-  "bot_12m": 113,
+  "bot_12m": 114,
   "ai_12m": 1,
-  "commits_90d": 50,
+  "commits_90d": 52,
   "ai_90d": 0,
   "active_2016": false,
   "yearly": {
@@ -3320,7 +3320,7 @@
    "2023": 20,
    "2024": 133,
    "2025": 114,
-   "2026": 174
+   "2026": 176
   }
  },
  {
@@ -3335,7 +3335,7 @@
   ],
   "first_commit": "2020-09-30",
   "last_commit": "2026-12-20",
-  "days_since_last": 0,
+  "days_since_last": 2,
   "status": "active",
   "commits": 428,
   "commits_12m": 39,
@@ -3367,7 +3367,7 @@
   ],
   "first_commit": "2020-08-07",
   "last_commit": "2026-10-08",
-  "days_since_last": 73,
+  "days_since_last": 75,
   "status": "active",
   "commits": 430,
   "commits_12m": 62,
@@ -3398,16 +3398,16 @@
    "https://github.com/Unipisa/Simu5G.git"
   ],
   "first_commit": "2021-04-14",
-  "last_commit": "2026-12-10",
-  "days_since_last": 10,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 3045,
-  "commits_12m": 1657,
+  "commits": 3057,
+  "commits_12m": 1669,
   "authors_12m": 7,
   "bot_12m": 0,
-  "ai_12m": 66,
-  "commits_90d": 624,
-  "ai_90d": 7,
+  "ai_12m": 0,
+  "commits_90d": 636,
+  "ai_90d": 0,
   "active_2016": false,
   "yearly": {
    "2021": 289,
@@ -3415,7 +3415,7 @@
    "2023": 143,
    "2024": 442,
    "2025": 407,
-   "2026": 1657
+   "2026": 1669
   }
  },
  {
@@ -3429,16 +3429,16 @@
    "https://github.com/SIPp/sipp.git"
   ],
   "first_commit": "2006-06-05",
-  "last_commit": "2026-12-16",
-  "days_since_last": 4,
+  "last_commit": "2026-12-22",
+  "days_since_last": 0,
   "status": "active",
-  "commits": 1939,
-  "commits_12m": 590,
+  "commits": 1942,
+  "commits_12m": 592,
   "authors_12m": 8,
   "bot_12m": 4,
-  "ai_12m": 535,
-  "commits_90d": 539,
-  "ai_90d": 520,
+  "ai_12m": 538,
+  "commits_90d": 542,
+  "ai_90d": 523,
   "active_2016": true,
   "yearly": {
    "2006": 110,
@@ -3461,7 +3461,7 @@
    "2023": 29,
    "2024": 82,
    "2025": 70,
-   "2026": 587
+   "2026": 590
   }
  },
  {
@@ -3476,7 +3476,7 @@
   ],
   "first_commit": "2021-02-10",
   "last_commit": "2026-12-09",
-  "days_since_last": 11,
+  "days_since_last": 13,
   "status": "active",
   "commits": 1232,
   "commits_12m": 68,
